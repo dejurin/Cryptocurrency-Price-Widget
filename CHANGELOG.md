@@ -9,12 +9,12 @@
 
 ## 1.5.0-rc.1 — Development preview
 
-This candidate was deployed to the isolated [dev environment](https://dev.co-in.io/), with all 14 site, builder and widget locales checked. At this stage, production still served the earlier Kraken, PHP parameter-protection and placement fixes. The changes below describe the dev candidate; a development-branch push does not update hosted widgets.
+This candidate was deployed to the isolated [dev environment](https://dev.co-in.io/), with all 14 site, builder and widget locales checked. At this stage, production still served the earlier price feed, PHP parameter-protection and placement fixes. The changes below describe the dev candidate; a development-branch push does not update hosted widgets.
 
 - Retain valid displayed prices during two-minute streaming revalidation; keep one-shot mode free of new polling loops.
 - Preserve the last valid FX snapshot and receipt time when a refresh fails.
-- Validate CoinLore identity for every requested asset and accepted cache entry; isolate individual Kraken pair failures and keep USD independent of FX loading.
-- Expand verified Kraken market coverage while sending only mappings needed by each widget.
+- Validate CoinLore identity for every requested asset and accepted cache entry; isolate failures for individual trading pairs and keep USD independent of FX loading.
+- Expand verified market coverage while sending only mappings needed by each widget.
 - Restore recognized bare embeds parsed into document head and preserve multiple-instance order.
 - Add adaptive themes, keyboard-accessible tabs and details, and a per-widget Live display toggle.
 - Render rows and icons immediately with waiting dots; reserve price space and fit long values on narrow layouts.

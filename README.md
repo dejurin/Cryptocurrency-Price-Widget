@@ -56,7 +56,7 @@ Something broken? [Open a GitHub issue](https://github.com/dejurin/Cryptocurrenc
 
 ## 🛠️ Under the hood
 
-CO-IN.IO hosts the scripts. Kraken and CoinLore supply crypto prices, MoneyConvert supplies fiat rates, and CryptoCompare supplies USD charts. Coverage varies by coin. The documentation and examples are available under the [MIT license](LICENSE).
+CO-IN.IO hosts the scripts. Crypto prices come from external market feeds, including CoinLore. MoneyConvert supplies fiat rates, and CryptoCompare supplies USD charts. Coverage varies by coin. The documentation and examples are available under the [MIT license](LICENSE).
 
 <details>
 <summary>Price list · copy the HTML example</summary>
